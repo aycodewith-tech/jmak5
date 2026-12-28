@@ -10,39 +10,7 @@ did; the selftest proves it section by section.
 
 ---
 
-## 1 — Rebrand → JMAK5
-
-| before | now |
-| --- | --- |
-| `BRAND = "JMAK"` | `BRAND = "JMAK5"` |
-| `VERSION = "JMAK 2.3.0 (macOS)"` | `VERSION = "JMAK5 5.0.0 (macOS)"` |
-| tagline "macOS Trading & Desktop Agent" | "AI Agent Automation Harness" |
-| data folder `~/.jmak` | **`~/.jmak5`** |
-| `~/Library/Logs/JMAK` | `~/Library/Logs/JMAK5` |
-| `dist/JMAK.app` | `dist/JMAK5.app` (`CFBundleName` / `CFBundleDisplayName`) |
-| page title "JMAK — macOS Agent" | "JMAK5 — AI Agent Automation Harness" |
-| sidebar "JMAK / MACOS AGENT" | "JMAK5 / AI AGENT HARNESS" |
-
-`JMAK5_HOME` is the env override (the old `JMAK_HOME` is still honoured so
-existing scripts keep working).
-
-## 2 — Trading removed
-
-Deleted: `strategy.py`, `desk.py`, `mt5auto.py`, `tradersbot.py`,
-`botscript.py`, `mt5locate.py`.
-
-Also removed: every trading route (`/api/strategies*`, `/api/desk*`,
-`/api/mt5*`, `/api/tradersbot*`), the Trading section / Traders Bot / Signal
-dashboard buttons, their modals, ~2000 lines of their CSS + JS, the MT5
-auto-setup at start-up and the trading health checks in `selfrepair.py`.
-
-The **Journal survived** — it was never trading-specific. It now lives in its
-own `journal.py` with the same routines and the same `journal_note` /
-`journal_read` agent tools, and gained workflow / security / agent / system
-filters. `brain.py` keeps `strategy_run = None` so the run loop is byte-for-byte
-the same as before.
-
-## 3–20 — the new features
+## The new features
 
 All of them live in `j4/` and are reachable from the sidebar.
 
