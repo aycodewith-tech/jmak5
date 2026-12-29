@@ -1,4 +1,5 @@
 # JMAK5 — what changed in 4.0
+[![How it works](https://www.gitskins.com/api/badge/diagram?repo=aycodewith-tech/jmak5)](https://www.gitskins.com/aycodewith-tech/jmak5)
 
 This build takes the macOS agent harness to **JMAK5: a full AI agent automation
 harness**. The trading side is gone and 20 new feature areas are in.
